@@ -1,0 +1,51 @@
+Current AppOps Service state:
+  Settings:
+    top_state_settle_time=+5s0ms
+
+  Op mode watchers:
+    Op CAMERA:
+      #0: ModeCallback{cb427d2 watchinguid=-1 flags=0x1 op=CAMERA from uid=1000 pid=1316}
+
+  Uid 1000:
+    state=pers
+    Package android:
+      MONITOR_LOCATION (allow / switch COARSE_LOCATION=allow): 
+        ServicioDePais=[
+          Access: [pers-s] 2026-12-23 18:40:01.399 (-1d7h31m55s728ms) duration=+2ms
+          Running start at: +14h42m40s29ms
+        ]
+  Uid u0a190:
+    state=top
+      CAMERA: mode=allow
+    Package com.ejemplo.camara:
+      CAMERA (allow): 
+        null=[
+          Access: [top-s] 2026-12-25 02:11:20.008 (-37s119ms) duration=+37s161ms
+          Running start at: +37s119ms
+          startNesting=2
+        ]
+      RECORD_AUDIO (allow): 
+        null=[
+          Access: [top-s] 2026-12-25 02:11:20.008 (-37s119ms)
+          Running start at: +5s1ms
+        ]
+      FINE_LOCATION (allow): 
+        null=[
+          Access: [fg-s] 2026-12-25 02:11:20.008 (-37s119ms) duration=+1s0ms
+        ]
+      SYSTEM_ALERT_WINDOW (allow): 
+        null=[
+          Running start at: +1s0ms
+        ]
+
+  Uid u0a191:
+    state=cch
+    capability=------
+    Package com.ejemplo.dormida:
+      CAMERA (allow):
+        null=[
+          Access: [fg-s] 2026-12-25 01:00:00.000 (-1h11m53s706ms) duration=+1s0ms
+        ]
+
+  AppOps policy location tags:
+    #0: 10190=com.ejemplo.camara[fused_location_provider]

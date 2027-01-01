@@ -1,0 +1,72 @@
+ACTIVITY MANAGER RUNNING PROCESSES (dumpsys activity processes)
+  All known processes:
+  *APP* UID 10190 ProcessRecord{9c4ed1f 4669:com.ejemplo.navegador/u0a190}
+    user #0 uid=10190 gids={3003, 50190, 20190, 9997}
+    mRequiredAbi=arm64-v8a instructionSet=null
+    dir=/data/app/~~aaaa==/com.ejemplo.navegador-bbbb==/base.apk data=/data/user/0/com.ejemplo.navegador
+    packageList={com.ejemplo.navegador}
+    compat={400dpi}
+    thread=android.app.IApplicationThread$Stub$Proxy@8eaf61e
+    pid=4669
+    lastActivityTime=-6m39s527ms    startUptimeTime=-13h8m28s441ms    startElapsedTime=-14h39m11s300ms
+    startSeq=54
+    mountMode=DEFAULT
+    lastPssTime=-36m30s374ms pssProcState=2 pssStatType=0 nextPssTime=+23m29s409ms
+    lastPss=264MB lastSwapPss=24MB lastCachedPss=0,00 lastCachedSwapPss=0,00 lastRss=373MB
+    trimMemoryLevel=0
+    reportedInteraction=true time=-1m20s147ms
+    adjSeq=109116 lruSeq=74676
+    oom adj: max=1001 curRaw=0 setRaw=0 cur=0 set=0
+ setSvc=-10000
+    mCurSchedGroup=2 setSchedGroup=2 systemNoUi=false
+    curProcState=2 mRepProcState=2 setProcState=2 lastStateTime=-13h8m28s238ms
+    curCapability=------ setCapability=------
+
+    cached=false empty=false
+    Services:
+      - ServiceRecord{d67808d u0 com.ejemplo.navegador/.DescargaService}
+      - ServiceRecord{e2f32e7 u0 com.ejemplo.navegador/com.ejemplo.lib.SyncService}: BackgroundStartPrivileges[allowsBackgroundActivityStarts=true, originatingToken=null]
+    Connected Providers:
+      - f4514cc/com.ejemplo.ajustes/.AjustesProvider->4669:com.ejemplo.navegador/u0a190 s1/1 u0/0 +14h39m10s768ms
+     Configuration={1.0 730mcc9mnc [es_CL] ldltr sw432dp}
+  *PERS* UID 1000 ProcessRecord{1a2b3c4 1316:system/1000}
+    user #0 uid=1000 gids={1065, 1018}
+    packageList={android, com.ejemplo.ajustes}
+    pid=1316
+    persistent=true
+    lastPssTime=-1h2m3s4ms pssProcState=0 pssStatType=0 nextPssTime=+1m0s0ms
+    lastPss=1,5GB lastSwapPss=15MB lastCachedPss=0,00 lastCachedSwapPss=0,00 lastRss=2,0GB
+    oom adj: max=-900 curRaw=-900 setRaw=-900 cur=-900 set=-900
+    curProcState=0 mRepProcState=0 setProcState=0 lastStateTime=-14h0m0s0ms
+  *APP* UID 10201 ProcessRecord{5d6e7f8 5001:com.ejemplo.reciente:remoto/u0a201}
+    user #0 uid=10201 gids={}
+    packageList={com.ejemplo.reciente}
+    pid=5001
+    lastPssTime=-- pssProcState=20 pssStatType=0 nextPssTime=+1s0ms
+    lastPss=0,00 lastSwapPss=0,00 lastCachedPss=0,00 lastCachedSwapPss=0,00 lastRss=0,00
+    curProcState=19 mRepProcState=19 setProcState=19 lastStateTime=-2s10ms
+  *APP* UID 99060 ProcessRecord{137ea49 30829:com.ejemplo.visor:sandboxed_process0:org.ejemplo.SandboxService0:0/u0a202i60}
+    user #0 uid=10202 ISOLATED uid=99060 gids={}
+    class=org.ejemplo.VisorApplication
+    packageList={com.ejemplo.lector}
+    pid=30829
+    lastPssTime=-47m14s454ms pssProcState=19 pssStatType=0 nextPssTime=+22m25s988ms
+    lastPss=5,1MB lastSwapPss=749KB lastCachedPss=5,1MB lastCachedSwapPss=749KB lastRss=53MB
+    curProcState=5 mRepProcState=5 setProcState=5 lastStateTime=-11m19s12ms
+    Services:
+      - ServiceRecord{a1572b2 u0 com.ejemplo.lector/org.ejemplo.SandboxService0:0}
+    lastCompactTime=0 lastCompactProfile=SOME
+
+  Isolated process list (sorted by uid):
+    Isolated #0: ProcessRecord{137ea49 30829:com.ejemplo.visor:sandboxed_process0:org.ejemplo.SandboxService0:0/u0a202i60}
+
+  OOM levels:
+    -900: SYSTEM_ADJ (   49,152K)
+
+  Process OOM control (4 total, non-act at 1, non-svc at 1):
+    PERS #3: sys    F/ /PER  LCMNFU  t: 0 1316:system/1000 (fixed)
+        state: cur=PER  set=PER  lastPss=999MB lastSwapPss=15MB lastCachedPss=0,00
+        cached=false empty=false hasAboveClient=false
+
+  PID mappings:
+    PID #1316: ProcessRecord{1a2b3c4 1316:system/1000}

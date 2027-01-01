@@ -1,0 +1,23 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+.kotlin/
+captures/
+*.apk
+*.keystore
+*.jks
+keystore.properties
+.DS_Store
+
+# Datos del teléfono: copias exportadas, bases y registros nunca van en el repositorio.
+*.vigia
+*.db
+*.db-*
+*.p12
+*.pfx
+*.bks
+*.pem
+*.key
+*.log

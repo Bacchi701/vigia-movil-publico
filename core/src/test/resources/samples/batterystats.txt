@@ -1,0 +1,12 @@
+Battery History (0% used):
+
+  Estimated power use (mAh):
+    Capacity: 4000, Computed drain: 1600, actual drain: 1650-1700, discharge percentage: 40
+    Global
+      screen: 800 apps: 800 duration: 3h 0m 0s 0ms 
+      cpu: 20.0 apps: 20.0
+    UID u0a195: 400 fg: 2.50 bg: 0.300 ( screen=250 (1h 0m 0s 0ms) cpu=3.50 (1h 0m 0s 0ms) ) 
+    UID 1000: 15.5 ( cpu=15.5 ) 
+    UID u0a190: 0.0625 ( cpu=0.0625 ) 
+
+All partial wake locks:

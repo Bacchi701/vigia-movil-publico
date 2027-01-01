@@ -1,0 +1,13 @@
+AGGREGATED OVER LAST 24 HOURS:
+  * com.ejemplo.navegador / u0a190 / v815411204:
+         TOTAL: 3,6% (107MB-118MB-125MB/31MB-54MB-68MB/127MB-131MB-134MB over 3)
+        Imp Bg: 2,0% (121MB-123MB-125MB/64MB-66MB-68MB/134MB-132MB-134MB over 2)
+  * .procesosistema / 1001 / v34:
+         TOTAL: 100% (4,5MB-15MB-27MB/0,94MB-2,1MB-3,4MB/51MB-50MB-92MB over 21)
+  * com.ejemplo.sinmemoria / u0a158 / v1:
+         TOTAL: 3,2%
+  * com.ejemplo.enorme / u0a200 / v1:
+         TOTAL: 100% (0,93GB-1,1GB-1,2GB/732KB-1,5MB-3,9MB/40MB-38MB-92MB over 2)
+
+Run time Stats:
+  SOff/Norm: +40m38s421ms

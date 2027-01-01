@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Ojo abierto: dos arcos y una pupila. -->
+    <path android:pathData="M26,54 C34,40 44,34 54,34 C64,34 74,40 82,54 C74,68 64,74 54,74 C44,74 34,68 26,54 Z"
+        android:strokeColor="#8FE3D0" android:strokeWidth="5" android:strokeLineJoin="round" />
+    <path android:pathData="M54,44 a10,10 0 1,0 0.01,0 Z" android:fillColor="#8FE3D0" />
+</vector>

@@ -1,0 +1,33 @@
+name: Compilar
+
+# Compila y prueba en GitHub. No firma ni publica nada: la clave de la app de uso no está aquí.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["**.md"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: compilar-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: gradle
+
+      - name: Probar y compilar
+        run: ./gradlew :core:test :app:testDebugUnitTest :app:assembleRelease

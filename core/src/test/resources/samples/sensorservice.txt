@@ -1,0 +1,33 @@
+Captured at: 02:11:53.706
+Sensor Device:
+Total 12 h/w sensors, 12 running 1 disabled clients:
+Sensor List:
+0x0000000b) ejemplo Accelerometer Non-wakeup | Ejemplo         | ver: 1 | type: android.sensor.accelerometer(1) | perm: n/a | flags: 0x00000980
+	continuous | minRate=1,00Hz | maxRate=400,00Hz | non-wakeUp |
+0x00000052) ejemplo Proximity Sensor Wakeup | Ejemplo         | ver: 1 | type: android.sensor.proximity(8) | perm: n/a | flags: 0x00000043
+	on-change | wakeUp |
+0x000000bf) pedometer  Non-wakeup     | Ejemplo         | ver: 1 | type: android.sensor.step_counter(19) | perm: android.permission.ACTIVITY_RECOGNITION | flags: 0x00000002
+	on-change | non-wakeUp |
+Fusion States:
+Active sensors:
+ejemplo Accelerometer Non-wakeup (handle=0x0000000b, connections=2)
+Socket Buffer size = 984 events
+WakeLock Status: not held 
+Mode : NORMAL
+Sensor Privacy: disabled
+3 active connections
+Connection Number: 0 
+	Operating Mode: NORMAL
+	 com.ejemplo.juego.Listener | WakeLockRefCount 0 | uid 10190 | cache size 0 | max cache size 0
+	 ejemplo Accelerometer Non-wakeup 0x0000000b | status: active | pending flush events 0 
+	 pedometer  Non-wakeup 0x000000bf | status: active | pending flush events 0 
+Connection Number: 1 
+	Operating Mode: NORMAL
+	 hidl_client_pid_1378 | WakeLockRefCount 0 | uid 1000 | cache size 0 | max cache size 0
+	 ejemplo Proximity Sensor Wakeup 0x00000052 | status: First flush pending | pending flush events 0 
+Connection Number: 2 
+	Operating Mode: NORMAL
+	 com.ejemplo.otra.Clase | WakeLockRefCount 0 | uid 10191 | cache size 0 | max cache size 0
+0 direct connections
+Previous Registrations:
+02:03:09 + 0x0000012e pid= 1316 uid= 1000 package=com.ejemplo.Antiguo samplingPeriod=0us batchingPeriod=0us

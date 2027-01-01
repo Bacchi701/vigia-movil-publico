@@ -1,0 +1,60 @@
+Current AppOps Service state:
+  Settings:
+    top_state_settle_time=+5s0ms
+
+  Uid u0a190:
+    state=cch
+    capability=------
+    appWidgetVisible=false
+    foregroundOps:
+      CAMERA: WATCHER
+      CAMERA: mode=foreground
+    Package com.ejemplo.navegador:
+      CAMERA (allow): 
+      RECORD_AUDIO (allow): 
+        null=[
+          Access: [top-s] 2026-12-20 10:15:30.123 (-4d1h2m3s4ms) duration=+8s12ms
+          Reject: [bg-s]2026-12-19 03:00:00.500 (-5d8h3s)
+        ]
+      READ_CONTACTS (allow): 
+        null=[
+          Access: [fg-upd] 2026-10-07 04:05:26.029 (-78d14h50m31s226ms) proxy[uid=10224, pkg=com.ejemplo.correo, attributionTag=null]
+        ]
+      WAKE_LOCK (allow): 
+        null=[
+          Access: [bg-s] 2026-12-16 19:56:19.227 (-7d22h59m32s508ms) duration=+8ms
+        ]
+  Uid 1000:
+    state=pers
+    capability=LCMNFU
+    appWidgetVisible=false
+    Package android:
+      FINE_LOCATION (allow): 
+        etiqueta=[
+          Access: [pers-s] 2026-12-24 11:32:10.000 (-7h)
+        ]
+  Uid u0a163:
+    state=bg
+    Package com.ejemplo.servicios:
+      FINE_LOCATION (allow): 
+        null=[
+          Access: [fgsvc-tp] 2026-12-23 17:27:40.578 (-1d1h28m16s677ms)
+          Access: [bg-s] 2026-12-23 17:00:00.000 (-1d2h)
+        ]
+
+Discrete accesses: 
+  Largest chain id: 0
+  Uid: 1000
+    Package: android
+      FINE_LOCATION
+        Attribution: null
+          Access [pers-s] at 2026-12-19 11:33:00.000
+  Uid: 10190
+    Package: com.ejemplo.navegador
+      CAMERA
+        Attribution: null
+          Access [top-s] at 2026-12-20 10:15:00.000 for 60000 milliseconds 
+      RECORD_AUDIO
+        Attribution: EtiquetaEjemplo
+          Access [top-s] at 2026-12-20 10:15:00.000
+          Access [cch-s] at 2026-12-21 23:59:00.000

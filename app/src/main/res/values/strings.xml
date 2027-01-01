@@ -1,0 +1,635 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vigía</string>
+
+    <!-- Recursos sensibles (SensitiveResource). -->
+    <string name="resource_camera">Cámara</string>
+    <string name="resource_microphone">Micrófono</string>
+    <string name="resource_location">Ubicación</string>
+    <string name="resource_photos_videos">Fotos y videos</string>
+    <string name="resource_files">Archivos y audio</string>
+    <string name="resource_contacts">Contactos</string>
+    <string name="resource_call_log">Registro de llamadas</string>
+    <string name="resource_sms">SMS</string>
+    <string name="resource_calendar">Calendario</string>
+    <string name="resource_clipboard">Portapapeles</string>
+    <string name="resource_body_sensors">Sensores corporales y actividad</string>
+
+    <!-- Avisos. -->
+    <string name="alerts_channel">Alertas</string>
+    <plurals name="new_alerts">
+        <item quantity="one">%d alerta nueva</item>
+        <item quantity="other">%d alertas nuevas</item>
+    </plurals>
+    <string name="alert_background">%1$s: %2$s en segundo plano</string>
+    <string name="alert_new_app">App nueva con permisos sensibles: %1$s (%2$s)</string>
+    <string name="alert_accessibility">Accesibilidad activada: %1$s</string>
+    <string name="alert_device_admin">Nuevo administrador del dispositivo: %1$s</string>
+    <string name="alert_permission_gained">%1$s recibió permiso de: %2$s</string>
+
+    <!-- Apps que comparten UID y UID que no son de ninguna app. -->
+    <string name="uid_shared">%1$s y %2$d más</string>
+    <string name="uid_vpn">%1$s (app de VPN)</string>
+    <string name="uid_removed">Apps desinstaladas</string>
+    <string name="uid_tethering">Conexión compartida</string>
+    <string name="uid_gone_app">App desinstalada, de otro perfil o aislada (UID %1$d)</string>
+    <string name="uid_system">Proceso del sistema (UID %1$d)</string>
+
+    <!-- Redes activas. -->
+    <string name="transport_wifi">Wi-Fi</string>
+    <string name="transport_mobile">Datos móviles</string>
+    <string name="transport_vpn">VPN</string>
+    <string name="transport_ethernet">Ethernet</string>
+
+    <!-- Por qué se cerró un proceso (ApplicationExitInfo). -->
+    <string name="exit_unknown">Motivo desconocido</string>
+    <string name="exit_self">La app se cerró sola</string>
+    <string name="exit_signaled">El sistema la terminó con una señal</string>
+    <string name="exit_low_memory">Falta de memoria</string>
+    <string name="exit_crash">Fallo de la app</string>
+    <string name="exit_crash_native">Fallo en código nativo</string>
+    <string name="exit_anr">La app no respondía</string>
+    <string name="exit_initialization">Falló al iniciar</string>
+    <string name="exit_permission_change">Cambio de permisos</string>
+    <string name="exit_resources">Consumo excesivo de recursos</string>
+    <string name="exit_user_requested">Cerrada o detenida por el usuario</string>
+    <string name="exit_user_stopped">Se cerró el perfil de usuario</string>
+    <string name="exit_dependency">Se cerró algo de lo que dependía</string>
+    <string name="exit_other">Otro motivo del sistema</string>
+    <string name="exit_freezer">Cerrada mientras estaba congelada</string>
+    <string name="exit_package_state">Cambió el estado de la app</string>
+    <string name="exit_package_updated">La app se actualizó</string>
+
+
+    <!-- Pantallas: barra inferior y títulos. -->
+    <string name="tab_summary">Resumen</string>
+    <string name="tab_sensitive">Sensibles</string>
+    <string name="tab_apps">Apps</string>
+    <string name="tab_network">Red</string>
+    <string name="tab_device">Equipo</string>
+    <string name="title_sensitive">Accesos sensibles</string>
+    <string name="title_apps">Apps</string>
+    <string name="title_network">Red</string>
+    <string name="title_device">Equipo</string>
+    <string name="title_protection">Protección</string>
+    <string name="title_alerts">Alertas</string>
+    <string name="title_permissions">Permisos</string>
+
+    <!-- Comunes. -->
+    <string name="back">Volver</string>
+    <string name="refresh">Actualizar</string>
+    <string name="update">Actualizar</string>
+    <string name="reading">Leyendo…</string>
+    <string name="loading">Cargando</string>
+    <string name="retry">Reintentar</string>
+    <string name="error_title">No se pudo leer este dato</string>
+    <string name="all">Todos</string>
+    <string name="none">Ninguna</string>
+    <string name="unknown_value">No informado</string>
+    <string name="today">Hoy</string>
+    <string name="yesterday">Ayer</string>
+    <string name="see_permissions">Ver permisos</string>
+    <string name="open_settings">Abrir ajustes</string>
+    <string name="open_app_settings">Abrir ajustes de la app</string>
+    <string name="settings_unavailable">Tu teléfono no tiene esa pantalla de ajustes</string>
+    <string name="unavailable">No disponible: %1$s</string>
+    <string name="reason_permission">falta un permiso</string>
+    <string name="reason_format">el teléfono lo entrega en un formato que Vigía no reconoce</string>
+    <string name="reason_failed">la lectura falló o el teléfono no ofrece el dato</string>
+    <string name="joined">%1$s · %2$s</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="duration_under_second">menos de 1 s</string>
+    <string name="duration_seconds">%1$d s</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours">%1$d h %2$d min</string>
+    <string name="value_mah">%1$s mAh</string>
+    <string name="value_celsius">%1$s °C</string>
+    <string name="value_percent">%1$d %%</string>
+    <string name="value_milliamps">%1$d mA</string>
+
+    <!-- Permisos que faltan. -->
+    <string name="missing_title">Faltan permisos</string>
+    <string name="missing_text">Sin ellos Vigía no puede ver quién usa la cámara, el micrófono o la ubicación. Toca aquí para ver cómo darlos, con Shizuku o desde un PC.</string>
+
+    <!-- Resumen. -->
+    <string name="last_read_title">Última lectura</string>
+    <string name="read_issue">La última lectura quedó incompleta: %1$s.</string>
+    <plurals name="new_records">
+        <item quantity="one">%d registro nuevo</item>
+        <item quantity="other">%d registros nuevos</item>
+    </plurals>
+    <string name="today_note">Cámara, micrófono y ubicación. No incluye las apps del sistema.</string>
+    <string name="today_unknown_title">Todavía no se ha leído hoy</string>
+    <string name="today_unknown_text">No significa que nadie haya usado nada: toca “Actualizar” para saberlo.</string>
+    <string name="today_none">Ninguna app tuya, según lo leído hasta ahora</string>
+    <plurals name="records">
+        <item quantity="one">%d acceso</item>
+        <item quantity="other">%d accesos</item>
+    </plurals>
+    <plurals name="system_records">
+        <item quantity="one">Aparte, %d acceso de apps del sistema</item>
+        <item quantity="other">Aparte, %d accesos de apps del sistema</item>
+    </plurals>
+    <plurals name="more_alerts">
+        <item quantity="one">Y %d alerta más</item>
+        <item quantity="other">Y %d alertas más</item>
+    </plurals>
+    <string name="summary_patch">Parche de seguridad: %1$s</string>
+    <plurals name="accessibility_count">
+        <item quantity="one">%d servicio de accesibilidad activo</item>
+        <item quantity="other">%d servicios de accesibilidad activos</item>
+    </plurals>
+    <string name="permissions_ok">Todos los permisos están concedidos</string>
+    <string name="permissions_pending">Hay permisos por conceder</string>
+
+    <!-- Sensibles. -->
+    <string name="period_24h">24 h</string>
+    <string name="period_7d">7 días</string>
+    <string name="period_30d">30 días</string>
+    <string name="show_system">Mostrar apps del sistema</string>
+    <string name="show_system_detail">Las que venían con el teléfono, como los servicios de Google.</string>
+    <string name="only_last_access">De fotos, contactos, portapapeles y demás, Android solo guarda el último acceso de cada app: no es la lista completa. De cámara, micrófono y ubicación guarda cada uno durante 7 días, con la hora al minuto.</string>
+    <string name="never_collected_title">Todavía no se ha leído nada</string>
+    <string name="never_collected_text">Vigía aún no tiene historial. Revisa los permisos y lee de nuevo.</string>
+    <string name="read_now">Leer ahora</string>
+    <string name="read_until">Leído hasta %1$s.</string>
+    <string name="only_restored">Este teléfono todavía no ha leído nada: lo que se ve viene de una copia.</string>
+    <string name="before_first_read">El historial completo empieza 7 días antes de la primera lectura de Vigía. De antes solo hay el último acceso de cada app, no todos.</string>
+    <string name="period_not_read_title">Este periodo todavía no se ha leído</string>
+    <string name="period_not_read_text">La última lectura fue antes. No significa que no pasara nada.</string>
+    <string name="timeline_empty_title">Sin accesos registrados en este periodo</string>
+    <string name="timeline_empty_text">Es lo que hay en el historial de Vigía con los filtros actuales.</string>
+    <string name="background">En segundo plano</string>
+    <string name="background_some">%1$d en segundo plano</string>
+    <plurals name="rejected_attempts">
+        <item quantity="one">%d intento rechazado</item>
+        <item quantity="other">%d intentos rechazados</item>
+    </plurals>
+    <string name="last_known">Último acceso conocido</string>
+    <plurals name="at_least_records">
+        <item quantity="one">Al menos %d acceso</item>
+        <item quantity="other">Al menos %d accesos</item>
+    </plurals>
+    <string name="with_service">Con un servicio activo, sin estar en pantalla</string>
+    <string name="with_service_some">%1$d con un servicio activo, sin estar en pantalla</string>
+    <string name="through">A través de %1$s</string>
+    <string name="gap_title">Sin historial completo entre %1$s y %2$s</string>
+    <string name="gap_text">Este teléfono no lo leyó a tiempo y Android ya había borrado esa parte: de ella solo se ve, como mucho, el último acceso de cada app y lo traído de una copia. No significa que no pasara nada más.</string>
+    <plurals name="hidden_system_records">
+        <item quantity="one">Hay %d acceso de apps del sistema sin mostrar.</item>
+        <item quantity="other">Hay %d accesos de apps del sistema sin mostrar.</item>
+    </plurals>
+
+    <!-- Apps. -->
+    <string name="search_apps">Buscar apps</string>
+    <string name="clear_search">Borrar la búsqueda</string>
+    <string name="sort_by">Ordenar por</string>
+    <string name="sort_name">Nombre</string>
+    <string name="sort_last_access">Último acceso</string>
+    <string name="sort_permissions">Más permisos</string>
+    <plurals name="app_count">
+        <item quantity="one">%d app</item>
+        <item quantity="other">%d apps</item>
+    </plurals>
+    <plurals name="hidden_system_apps">
+        <item quantity="one">Hay %d app del sistema sin mostrar.</item>
+        <item quantity="other">Hay %d apps del sistema sin mostrar.</item>
+    </plurals>
+    <string name="apps_empty_title">Ninguna app coincide</string>
+    <string name="apps_empty_text">Prueba con otro nombre o muestra las apps del sistema.</string>
+    <string name="no_sensitive_permissions">Sin permisos sensibles</string>
+    <plurals name="can_use">
+        <item quantity="one">Puede usar %1$d recurso: %2$s</item>
+        <item quantity="other">Puede usar %1$d recursos: %2$s</item>
+    </plurals>
+    <string name="last_access">Último acceso: %1$s</string>
+    <string name="no_access_30d">Sin accesos registrados en 30 días</string>
+    <string name="view_running">En marcha</string>
+    <string name="view_installed">Instaladas</string>
+
+    <!-- Apps en marcha. -->
+    <plurals name="process_count">
+        <item quantity="one">%d proceso</item>
+        <item quantity="other">%d procesos</item>
+    </plurals>
+    <plurals name="service_count">
+        <item quantity="one">%d servicio</item>
+        <item quantity="other">%d servicios</item>
+    </plurals>
+    <string name="running_total">En marcha: %1$s · %2$s</string>
+    <string name="ram_free">RAM libre: %1$s de %2$s</string>
+    <string name="running_note">Se actualiza cada 5 s. La memoria es la última que midió Android. “Ajustes” lleva a “Forzar detención”.</string>
+    <string name="running_settings">Ajustes</string>
+    <string name="running_settings_description">Abrir los ajustes de Android de %1$s</string>
+    <string name="running_memory">Memoria %1$s, de hace %2$s o más</string>
+    <string name="running_memory_no_age">Memoria %1$s</string>
+    <string name="running_memory_none">Memoria: sin medir todavía</string>
+    <string name="state_persistent">Del sistema, siempre en marcha</string>
+    <string name="state_foreground">En primer plano</string>
+    <string name="state_foreground_service">Con un servicio en primer plano</string>
+    <string name="state_bound">Activa por el sistema u otra app</string>
+    <string name="state_visible">Importante ahora, según Android</string>
+    <string name="state_cached">En caché, por si vuelve a usarse</string>
+
+    <!-- Apps instaladas: medidas y filtro. -->
+    <string name="sort_memory">Memoria</string>
+    <string name="sort_battery">Batería</string>
+    <string name="sort_data">Datos (30 días)</string>
+    <string name="sort_storage">Espacio</string>
+    <string name="sort_screen_time">Tiempo en pantalla (7 días)</string>
+    <string name="value_memory">Memoria en marcha (24 h): %1$s</string>
+    <string name="value_memory_none">Memoria: sin dato</string>
+    <string name="value_battery">Batería estimada: %1$s</string>
+    <string name="value_battery_none">Batería: sin dato</string>
+    <string name="value_data">Datos (30 días): %1$s</string>
+    <string name="value_data_none">Datos: sin registro</string>
+    <string name="value_storage">Espacio: %1$s</string>
+    <string name="value_storage_none">Espacio: sin dato</string>
+    <string name="value_screen_time">En pantalla (unos 7 días): %1$s</string>
+    <string name="value_screen_time_none">Sin tiempo en pantalla registrado</string>
+    <string name="metric_reading">Midiendo… puede tardar unos segundos.</string>
+    <string name="metric_memory_note">Es la media de cuando estaba en marcha, sumando sus procesos aunque no hayan funcionado a la vez: una app que funcionó unos minutos puede salir por encima de otra que estuvo todo el día.</string>
+    <string name="metric_shared_note">Las apps que comparten identidad suman en una sola de ellas: las demás salen sin dato.</string>
+    <string name="metric_battery_note">Es la estimación de Android desde la última carga completa.</string>
+    <string name="not_opened">Sin abrir en 30 días</string>
+    <string name="not_opened_detail">Según Android, que anota cuándo estuvo en pantalla: un teclado, un widget o un servicio pueden trabajar sin salir.</string>
+    <string name="last_on_screen">Última vez en pantalla: %1$s</string>
+    <string name="never_on_screen">Android no tiene anotado que haya estado en pantalla</string>
+    <string name="not_opened_empty">Ninguna app lleva 30 días sin abrirse</string>
+    <string name="not_opened_empty_installed">Ninguna instalada por ti lleva 30 días sin abrirse</string>
+    <string name="not_opened_empty_text">Todas se abrieron en los últimos 30 días, según Android, o se instalaron hace menos.</string>
+
+    <!-- Ahora mismo. -->
+    <string name="now_title">Ahora mismo</string>
+    <string name="now_camera">Usando la cámara</string>
+    <string name="now_microphone">Usando el micrófono</string>
+    <string name="now_location">Pidiendo la ubicación</string>
+    <string name="now_sensors">Con sensores activados</string>
+    <string name="sensor_kind_motion">Movimiento</string>
+    <string name="sensor_kind_orientation">Orientación</string>
+    <string name="sensor_kind_compass">Brújula</string>
+    <string name="sensor_kind_proximity">Proximidad</string>
+    <string name="sensor_kind_light">Luz ambiente</string>
+    <string name="sensor_kind_steps">Pasos</string>
+    <string name="sensor_kind_heart">Pulso</string>
+    <string name="sensor_kind_other">Otro sensor</string>
+    <string name="now_none">Ninguna app</string>
+    <plurals name="now_system">
+        <item quantity="one">Aparte, %d app del sistema</item>
+        <item quantity="other">Aparte, %d apps del sistema</item>
+    </plurals>
+    <string name="now_since">Desde %1$s</string>
+    <string name="now_unavailable">No se puede saber: %1$s.</string>
+    <string name="now_note">Se actualiza cada 5 s. Pedir la ubicación no es leer el GPS, y un sensor activado no prueba que la app reciba datos.</string>
+    <string name="now_note_no_sensors">Que no salgan sensores no significa que nadie los lea.</string>
+
+    <!-- Detalle de una app. -->
+    <string name="detail_reading">Leyendo los datos de la app. Puede tardar unos segundos.</string>
+    <string name="app_gone">Esta app ya no está instalada. Solo queda su historial.</string>
+    <string name="system_app">App del sistema</string>
+    <string name="installed_from">Instalada desde: %1$s</string>
+    <string name="installer_unknown">Android no indica desde dónde se instaló</string>
+    <string name="detail_permissions">Permisos sensibles que tiene</string>
+    <string name="detail_consumption">Actividad y consumo</string>
+    <plurals name="shared_uid">
+        <item quantity="one">Comparte identidad con %d app más: datos, memoria, CPU y batería son del conjunto.</item>
+        <item quantity="other">Comparte identidad con %d apps más: datos, memoria, CPU y batería son del conjunto.</item>
+    </plurals>
+    <string name="detail_foreground">Tiempo en pantalla (unos 7 días)</string>
+    <string name="detail_data">Datos usados (30 días)</string>
+    <string name="data_split">%1$s (Wi-Fi %2$s · móvil %3$s)</string>
+    <string name="detail_storage">Espacio que ocupa</string>
+    <string name="storage_split">App %1$s · datos %2$s (de ellos, caché %3$s)</string>
+    <string name="detail_memory">Memoria mientras estaba en marcha (últimas 24 h)</string>
+    <string name="detail_cpu">Procesador desde la última carga completa</string>
+    <string name="detail_battery">Batería estimada desde la última carga completa</string>
+    <string name="detail_exits">Cierres recientes</string>
+    <string name="no_exits">Android no recuerda cierres recientes</string>
+    <string name="detail_no_record">Android no tiene datos de esta app en este periodo o no se pudo leer</string>
+    <string name="exit_detail">Detalle técnico de Android: %1$s</string>
+    <string name="detail_history">Historial</string>
+    <string name="history_app_empty">Todavía no hay nada que mostrar de esta app.</string>
+    <string name="history_app_no_sample">Memoria y batería: sin muestra de Vigía</string>
+    <string name="history_app_memory">Memoria: %s</string>
+    <string name="history_app_memory_none">Memoria: sin dato</string>
+    <string name="history_app_battery">Batería: hasta %s acumulados desde una carga completa</string>
+    <string name="history_app_battery_none">Batería: sin dato</string>
+    <string name="history_app_sampled">Cada cifra es la más alta de las muestras de ese día; la última, a las %s.</string>
+    <string name="history_app_data">Datos: %s</string>
+    <string name="history_app_data_none">Datos: Android no anotó tráfico</string>
+    <string name="history_app_data_issue">Datos por día no disponibles: %s</string>
+    <string name="history_app_gone_data">Sin la app instalada, Android no da sus datos de red.</string>
+    <string name="history_app_note">Memoria: la media mientras estaba en marcha en las 24 horas anteriores a la lectura. Batería: lo acumulado desde la última carga completa hasta la lectura, no lo gastado ese día. Son muestras, como mucho cada 12 horas, y de cada día se guarda el valor más alto. Los datos son los que anota Android (hoy, hasta ahora), con los bordes de cada día aproximados. Un día que no aparece no tiene nada anotado.</string>
+    <string name="detail_accesses">Accesos guardados</string>
+    <string name="detail_no_accesses">Sin accesos en el historial de Vigía, que guarda hasta 90 días desde que empezó a leer.</string>
+    <string name="force_stop">Forzar detención en Ajustes</string>
+    <string name="force_stop_note">Abre la información de la app en Android: ahí están “Forzar detención” y sus permisos.</string>
+    <string name="uninstall">Desinstalar</string>
+    <string name="uninstall_unavailable">Android no ofrece desinstalar desde aquí</string>
+
+    <!-- Red. -->
+    <string name="connection_title">Conexión ahora</string>
+    <string name="no_connection">Sin conexión</string>
+    <string name="connected_by">Conectado por %1$s</string>
+    <string name="vpn_on">VPN activa</string>
+    <string name="vpn_off">Sin VPN</string>
+    <string name="private_dns_off">DNS privado desactivado</string>
+    <string name="private_dns_auto">DNS privado activo (automático)</string>
+    <string name="private_dns_server">DNS privado activo: %1$s</string>
+    <string name="show_details">Ver detalles técnicos</string>
+    <string name="hide_details">Ocultar detalles técnicos</string>
+    <string name="ip_addresses">Direcciones IP</string>
+    <string name="dns_servers">Servidores DNS</string>
+    <string name="network_interface">Interfaz</string>
+    <string name="network_privacy">Vigía no puede ver qué sitios visita una app ni qué envía: solo cuántos datos mueve.</string>
+    <string name="days_title">Datos por día</string>
+    <string name="day_no_record">Sin registro de Android</string>
+    <string name="days_note">Todo el tráfico del teléfono según lo que anota Android; hoy va hasta ahora y los bordes de cada día son aproximados. “Sin registro” no es lo mismo que cero: puede que no hubiera tráfico, que el teléfono estuviera apagado o que Android ya no lo guarde, y no se puede distinguir.</string>
+    <string name="usage_title">Datos por app</string>
+    <string name="usage_empty">Android no registra tráfico en este periodo</string>
+    <string name="usage_resolution">Android anota el tráfico en tramos de unas 2 horas, así que los bordes del periodo son aproximados.</string>
+    <string name="wifi_mobile">Wi-Fi %1$s · móvil %2$s</string>
+    <string name="speed_title">Velocidad ahora</string>
+    <string name="speed_down">Bajada: %1$s</string>
+    <string name="speed_up">Subida: %1$s</string>
+    <string name="per_second">%1$s/s</string>
+    <string name="speed_unknown">sin dato</string>
+    <string name="speed_measuring">Midiendo…</string>
+    <string name="speed_unsupported">Este teléfono no lleva la cuenta de su velocidad.</string>
+    <string name="speed_note">La de todo el teléfono, cada 2 segundos mientras miras.</string>
+    <string name="speed_vpn_note">Con una VPN activa no se sabe si Android cuenta dos veces lo que pasa por ella.</string>
+
+    <!-- Equipo. -->
+    <string name="battery_title">Batería</string>
+    <string name="not_reported">No disponible en este teléfono</string>
+    <string name="charging">Cargando</string>
+    <string name="not_charging">Sin cargar</string>
+    <string name="battery_temperature">Temperatura de la batería</string>
+    <string name="battery_current">Corriente ahora</string>
+    <string name="battery_cycles">Ciclos de carga</string>
+    <string name="ram_title">Memoria RAM</string>
+    <string name="storage_title">Almacenamiento</string>
+    <string name="used_of_total">En uso %1$s de %2$s</string>
+    <string name="free_space">Libre: %1$s</string>
+    <string name="history_title">Historial del teléfono</string>
+    <string name="history_empty">Todavía no hay muestras. Se guarda una cada vez que Vigía lee.</string>
+    <string name="history_day">%1$s · %2$s</string>
+    <plurals name="history_readings">
+        <item quantity="one">%d lectura</item>
+        <item quantity="other">%d lecturas</item>
+    </plurals>
+    <string name="history_battery">Batería entre %1$d %% y %2$d %%</string>
+    <string name="history_battery_same">Batería al %d %%</string>
+    <string name="history_temperature">Batería, hasta %s</string>
+    <string name="history_ram">Memoria en uso, hasta %s</string>
+    <string name="history_storage">Almacenamiento usado: %s</string>
+    <string name="history_connection_unknown">Conexión: sin dato</string>
+    <plurals name="seen_wifi">
+        <item quantity="one">Wi-Fi en %1$d de %2$d lectura</item>
+        <item quantity="other">Wi-Fi en %1$d de %2$d lecturas</item>
+    </plurals>
+    <plurals name="seen_mobile">
+        <item quantity="one">Datos móviles en %1$d de %2$d lectura</item>
+        <item quantity="other">Datos móviles en %1$d de %2$d lecturas</item>
+    </plurals>
+    <plurals name="seen_offline">
+        <item quantity="one">Sin conexión en %1$d de %2$d lectura</item>
+        <item quantity="other">Sin conexión en %1$d de %2$d lecturas</item>
+    </plurals>
+    <plurals name="seen_vpn">
+        <item quantity="one">VPN activa en %1$d de %2$d lectura</item>
+        <item quantity="other">VPN activa en %1$d de %2$d lecturas</item>
+    </plurals>
+    <plurals name="seen_private_dns">
+        <item quantity="one">DNS privado activo en %1$d de %2$d lectura</item>
+        <item quantity="other">DNS privado activo en %1$d de %2$d lecturas</item>
+    </plurals>
+    <string name="history_note">Son muestras tomadas cuando Vigía lee (cada varias horas): lo que pase entre una y otra no se ve. La conexión es la que había en cada lectura, contando solo las que la anotaron.</string>
+    <string name="temperatures_title">Temperatura</string>
+    <string name="thermal_none">Normal</string>
+    <string name="thermal_light">Algo caliente</string>
+    <string name="thermal_moderate">Caliente</string>
+    <string name="thermal_severe">Muy caliente: puede ir lento</string>
+    <string name="thermal_critical">Temperatura crítica</string>
+    <string name="thermal_emergency">Emergencia por calor</string>
+    <string name="thermal_shutdown">Apagándose por calor</string>
+    <string name="thermal_unknown">Estado térmico desconocido</string>
+    <string name="sensor">%1$s (%2$s)</string>
+    <string name="sensor_cpu">Procesador</string>
+    <string name="sensor_gpu">Gráficos</string>
+    <string name="sensor_battery">Batería</string>
+    <string name="sensor_skin">Superficie</string>
+    <string name="sensor_usb">Puerto USB</string>
+    <string name="sensor_amplifier">Antena</string>
+    <string name="sensor_npu">Chip de inteligencia artificial</string>
+    <string name="sensor_other">Sensor</string>
+    <string name="memory_by_app">Memoria por app</string>
+    <string name="memory_by_app_note">Memoria que ocupaba mientras estaba en marcha en las últimas 24 horas. Se suman sus procesos, aunque no hayan funcionado a la vez.</string>
+    <string name="battery_by_app">Batería por app</string>
+    <string name="battery_by_app_note">Estimación de Android desde la última carga completa.</string>
+    <string name="read_at">Leído: %1$s.</string>
+    <string name="ranking_empty">Android no ha anotado ninguna app todavía</string>
+    <string name="show_less">Ver menos</string>
+    <plurals name="show_all">
+        <item quantity="one">Ver %d</item>
+        <item quantity="other">Ver los %d</item>
+    </plurals>
+
+    <!-- Protección. -->
+    <string name="patch_title">Parche de seguridad</string>
+    <string name="patch_text">Es la fecha de las últimas correcciones de Android instaladas.</string>
+    <plurals name="patch_old">
+        <item quantity="one">Lleva %d mes sin actualizarse. Revisa si hay una actualización en Ajustes.</item>
+        <item quantity="other">Lleva %d meses sin actualizarse. Revisa si hay una actualización en Ajustes.</item>
+    </plurals>
+    <string name="lock_title">Bloqueo de pantalla</string>
+    <string name="lock_on">Bloqueo de pantalla activado</string>
+    <string name="lock_off">Sin bloqueo de pantalla</string>
+    <string name="lock_text">El PIN, patrón o huella protegen tus datos si pierdes el teléfono.</string>
+    <string name="usb_title">Depuración USB</string>
+    <string name="usb_on">Depuración USB activada</string>
+    <string name="usb_off">Depuración USB apagada</string>
+    <string name="usb_text">Permite controlar el teléfono desde un PC por cable. Conviene apagarla cuando no la uses.</string>
+    <string name="wireless_title">Depuración inalámbrica</string>
+    <string name="wireless_on">Depuración inalámbrica activada</string>
+    <string name="wireless_off">Depuración inalámbrica apagada</string>
+    <string name="wireless_unknown">No se pudo comprobar</string>
+    <string name="wireless_text">Permite controlar el teléfono desde un PC por Wi-Fi. Si no la usas, déjala apagada.</string>
+    <string name="accessibility_title">Servicios de accesibilidad</string>
+    <string name="accessibility_text">Pueden leer todo lo que hay en pantalla y tocar por ti. Deja solo los que reconozcas.</string>
+    <string name="admins_title">Administradores del dispositivo</string>
+    <string name="admins_text">Pueden imponer reglas, bloquear o borrar el teléfono.</string>
+    <string name="listeners_title">Leen tus notificaciones</string>
+    <string name="listeners_text">Ven el texto de todos los avisos, incluidos mensajes y códigos.</string>
+    <string name="keyboards_title">Teclados activados</string>
+    <string name="keyboards_text">Un teclado puede ver todo lo que escribes.</string>
+    <string name="overlay_title">Pueden mostrarse sobre otras apps</string>
+    <string name="overlay_text">Podrían tapar la pantalla con algo que parezca otra cosa.</string>
+    <string name="usage_access_title">Ven qué apps usas</string>
+    <string name="usage_access_text">Tienen “Acceso de uso”. Vigía es una de ellas cuando le das ese permiso.</string>
+    <string name="none_installed_by_you">Ninguna instalada por ti</string>
+    <plurals name="show_system_powers">
+        <item quantity="one">Ver %d que venía con el teléfono</item>
+        <item quantity="other">Ver %d que venían con el teléfono</item>
+    </plurals>
+    <string name="hide_system_powers">Ocultar las que venían con el teléfono</string>
+
+    <!-- Alertas. -->
+    <string name="alerts_note">Las alertas avisan, no bloquean, y pueden llegar horas después. Solo cubren lo ocurrido desde la primera lectura. No avisan del uso en segundo plano de las apps que venían con el teléfono (Google, Chrome, Maps…) ni de los accesos hechos con un servicio activo: míralos en Sensibles.</string>
+    <string name="no_alerts">No hay alertas</string>
+    <string name="no_alerts_text">Vigía avisa cuando una app que no venía con el teléfono usa cámara, micrófono o ubicación en segundo plano. También avisa de apps nuevas con permisos sensibles, de apps que ya estaban y reciben su primer permiso sensible, o el de cámara o micrófono, y de accesibilidad o administradores nuevos.</string>
+    <string name="alert_detected">Detectado %1$s</string>
+    <string name="alert_row_background">Usó %1$s en segundo plano</string>
+    <string name="alert_row_new_app">App nueva con permisos sensibles: %1$s</string>
+    <string name="alert_row_accessibility">Activó un servicio de accesibilidad: puede leer la pantalla y tocar por ti</string>
+    <string name="alert_row_device_admin">Se hizo administradora del dispositivo</string>
+    <string name="alert_row_permission_gained">Recibió permiso de: %1$s</string>
+
+    <!-- Permisos. -->
+    <string name="purpose_dump">Leer quién usó cámara, micrófono y ubicación, y las temperaturas</string>
+    <string name="purpose_usage">Saber qué apps usas, sus datos de red y el espacio que ocupan</string>
+    <string name="purpose_battery">Ver el consumo de procesador de cada app</string>
+    <string name="granted">Concedido. %1$s.</string>
+    <string name="missing">Falta. %1$s.</string>
+    <string name="check_again">Comprobar de nuevo</string>
+    <string name="commands_title">Cómo darlos desde el PC</string>
+    <string name="commands_steps">1. En el teléfono, activa las opciones de desarrollador y la depuración USB.\n2. Conéctalo al PC con el cable y acepta el aviso.\n3. En el PC, ejecuta estas tres órdenes. No bastan los ajustes del teléfono.</string>
+    <string name="copy_commands">Copiar las órdenes</string>
+    <string name="commands_after">Cuando termines, conviene apagar la depuración USB. Si desinstalas Vigía se borra su historial y hay que repetir el paso.</string>
+    <string name="notifications_title">Avisos</string>
+    <string name="notifications_on">Las alertas te llegarán como aviso.</string>
+    <string name="notifications_off">Los avisos están desactivados: las alertas solo se verán dentro de Vigía.</string>
+    <string name="allow_notifications">Permitir avisos</string>
+    <string name="background_reading_title">Lectura periódica</string>
+    <string name="battery_unrestricted">Batería de Vigía: sin restricciones.</string>
+    <string name="battery_restricted">Batería de Vigía: no está “Sin restricciones”. Android puede espaciar su lectura periódica a días.</string>
+    <string name="battery_gaps">Con menos lecturas quedan huecos, sobre todo en la memoria, que Android solo guarda unas 24 horas.</string>
+    <string name="battery_tip">En los ajustes de Vigía, pon Batería en “Sin restricciones” y desactiva “Pausar actividad si no se usa”. No deja nada funcionando: solo evita que Android retrase la lectura de cada pocas horas.</string>
+
+    <!-- Copia del historial. -->
+    <string name="title_backup">Copia del historial</string>
+    <string name="backup_card">Guarda el historial en un archivo cifrado o recupéralo</string>
+    <string name="cancel">Cancelar</string>
+    <string name="backup_export">Exportar</string>
+    <string name="backup_export_text">Guarda en un archivo cifrado los accesos, las alertas y las muestras que Vigía tiene (hasta 90 días). Sin la contraseña no se puede recuperar.</string>
+    <string name="backup_cloud">Si lo guardas en una carpeta en la nube, la app de esa nube lo subirá.</string>
+    <string name="backup_no_automatic">No hay copia automática: si desinstalas Vigía o pierdes el teléfono, el historial se pierde, salvo lo que esté en una copia. Cada copia tiene solo lo que había al hacerla.</string>
+    <string name="backup_export_choose">Elegir dónde guardar</string>
+    <string name="backup_restore">Restaurar</string>
+    <string name="backup_restore_text">Añade lo que falte de una copia, sin borrar ni cambiar lo que ya hay y sin avisos. Solo vuelve lo de los últimos 90 días.</string>
+    <string name="backup_other_phone">Si la copia es de otro teléfono, sus datos se verán mezclados con los de este: Vigía no los distingue. Las lecturas de una copia no cuentan como hechas aquí: sus periodos pueden seguir marcados como “sin historial completo”.</string>
+    <string name="backup_restore_choose">Elegir la copia</string>
+    <string name="backup_new_password">Contraseña de la copia</string>
+    <string name="backup_password_title">Escribe la contraseña de la copia</string>
+    <string name="backup_file">Archivo: %1$s</string>
+    <string name="backup_pending">La copia todavía no está guardada: se escribe al pulsar “Guardar la copia”.</string>
+    <string name="backup_password_warning">Apúntala bien: sin ella nadie puede abrir la copia, tampoco Vigía. No se guarda en ningún sitio.</string>
+    <string name="backup_password">Contraseña</string>
+    <string name="backup_password_repeat">Repite la contraseña</string>
+    <string name="backup_password_minimum">Caracteres como mínimo: %1$d</string>
+    <string name="backup_password_different">No coinciden</string>
+    <string name="backup_export_run">Guardar la copia</string>
+    <string name="backup_restore_run">Restaurar</string>
+    <string name="backup_exporting">Cifrando y guardando…</string>
+    <string name="backup_restoring">Descifrando y restaurando…</string>
+    <string name="backup_wait">Puede tardar unos segundos. No cierres Vigía.</string>
+    <string name="backup_saved">Copia guardada</string>
+    <string name="backup_restored">Copia restaurada</string>
+    <string name="backup_not_saved">No se guardó la copia</string>
+    <string name="backup_not_restored">No se restauró nada</string>
+    <plurals name="backup_records">
+        <item quantity="one">Contiene %d registro.</item>
+        <item quantity="other">Contiene %d registros.</item>
+    </plurals>
+    <string name="backup_saved_on">Guardada: %1$s. Lo que Vigía anote después no está en ella.</string>
+    <plurals name="backup_added">
+        <item quantity="one">Se añadió %d registro.</item>
+        <item quantity="other">Se añadieron %d registros.</item>
+    </plurals>
+    <string name="backup_counts">Accesos: %1$d · alertas: %2$d · muestras del teléfono: %3$d · muestras por app: %4$d</string>
+    <string name="backup_nothing_added">No había nada que añadir.</string>
+    <plurals name="backup_already">
+        <item quantity="one">%d registro ya estaba y se queda como estaba.</item>
+        <item quantity="other">%d registros ya estaban y se quedan como estaban.</item>
+    </plurals>
+    <plurals name="backup_outside">
+        <item quantity="one">%d registro no se restauró: está fuera de los 90 días que Vigía guarda.</item>
+        <item quantity="other">%d registros no se restauraron: están fuera de los 90 días que Vigía guarda.</item>
+    </plurals>
+    <plurals name="backup_discarded">
+        <item quantity="one">%d registro no se restauró: tiene fecha futura o datos que no cuadran.</item>
+        <item quantity="other">%d registros no se restauraron: tienen fecha futura o datos que no cuadran.</item>
+    </plurals>
+    <string name="backup_made">Copia hecha el %1$s: lo que pasara después no está en ella.</string>
+    <string name="backup_not_a_copy">Ese archivo no es una copia de Vigía.</string>
+    <string name="backup_unknown_version">La copia tiene un formato que esta versión de Vigía no conoce.</string>
+    <string name="backup_too_large">El archivo es demasiado grande para ser una copia de Vigía.</string>
+    <string name="backup_wrong_password">La contraseña no es esa o el archivo está dañado: no se puede distinguir.</string>
+    <string name="backup_export_failed">No se pudo escribir el archivo. Si quedó alguno, no lo des por bueno.</string>
+    <string name="backup_restore_failed">No se pudo leer el archivo o guardar sus datos. El historial no ha cambiado.</string>
+
+    <!-- Shizuku: lo que necesita permisos de consola. -->
+    <string name="title_shizuku">Shizuku</string>
+    <string name="shizuku_entry">Cerrar apps, quitarles permisos y ver sus conexiones y su procesador en vivo. También da los permisos sin PC.</string>
+    <string name="shizuku_what">Shizuku es una app aparte que presta a Vigía los permisos de la consola del teléfono. Con ellos Vigía puede cerrar apps, quitarles permisos y ver sus conexiones y su procesador.</string>
+    <string name="shizuku_cost">Es mucho poder: dale permiso solo a apps en las que confíes y descarga Shizuku únicamente de su página oficial. Vigía no pide permiso de internet; lo que corre con Shizuku sí podría usar la red, y el código de Vigía no lo hace. Vigía usa una lista corta de órdenes y no toca las apps que venían con el teléfono ni las de VPN.</string>
+    <string name="shizuku_not_installed">Shizuku no está instalado</string>
+    <string name="shizuku_not_running">Shizuku está detenido</string>
+    <string name="shizuku_needs_permission">Falta dar permiso a Vigía</string>
+    <string name="shizuku_denied">Shizuku tiene denegado el permiso</string>
+    <string name="shizuku_ready">Shizuku está listo</string>
+    <string name="shizuku_install_steps">Descarga el APK de la versión más nueva desde su página oficial en GitHub e instálalo. Después vuelve aquí.</string>
+    <string name="shizuku_download">Abrir la página de descarga</string>
+    <string name="shizuku_start_steps">Se inicia desde el teléfono, sin PC:\n1. Conéctate a una red Wi-Fi de confianza.\n2. En las opciones de desarrollador, activa la “Depuración inalámbrica”.\n3. Abre Shizuku y, en “Iniciar mediante depuración inalámbrica”, sigue el emparejamiento (solo la primera vez) y toca “Iniciar”.\n4. Apaga la depuración inalámbrica. Si Shizuku se detiene al hacerlo, déjala encendida solo mientras lo uses.\nTras reiniciar el teléfono hay que iniciarlo de nuevo. Desde la versión 13.6 puede hacerlo solo al conectarse a una Wi-Fi de confianza.</string>
+    <string name="shizuku_open">Abrir Shizuku</string>
+    <string name="shizuku_developer_options">Opciones de desarrollador</string>
+    <string name="shizuku_allow">Dar permiso</string>
+    <string name="shizuku_denied_steps">Abre Shizuku, entra en “Apps autorizadas” y activa Vigía.</string>
+    <string name="shizuku_ready_text">Vigía ya puede usar las funciones de control.</string>
+    <string name="shizuku_self_title">Permisos de Vigía</string>
+    <string name="shizuku_self_text">Faltan permisos que antes se daban desde un PC. Shizuku puede darlos ahora.</string>
+    <string name="shizuku_self_button">Dar los permisos a Vigía</string>
+    <string name="see_shizuku">Ver Shizuku</string>
+
+    <!-- Órdenes sobre una app. -->
+    <string name="control_title">Control</string>
+    <string name="control_needs_shizuku">Con Shizuku puedes cerrar esta app, quitarle permisos y frenar lo que hace en segundo plano.</string>
+    <string name="control_stop">Cerrar a la fuerza</string>
+    <string name="control_revoke">Quitar permiso</string>
+    <string name="control_restrict">Restringir en segundo plano</string>
+    <string name="control_restrict_detail">Puede dejar de avisarte o de sincronizarse.</string>
+    <string name="confirm_stop_title">¿Cerrar %1$s?</string>
+    <string name="confirm_stop_text">Se detiene todo lo suyo, también alarmas y avisos, hasta que la vuelvas a abrir.</string>
+    <string name="confirm_revoke_title">¿Quitar %1$s a %2$s?</string>
+    <string name="confirm_revoke_text">La app se cerrará y puede volver a pedirlo. Para devolverlo, usa los Ajustes del teléfono.</string>
+    <string name="confirm">Confirmar</string>
+    <string name="confirm_revoke_files">También pierde el acceso a los archivos, que en esta app da paso a las fotos.</string>
+    <string name="confirm_restrict_title">¿Restringir %1$s?</string>
+    <string name="confirm_restrict_text">Limita lo que hace cuando no la tienes abierta: puede dejar de sincronizar, perder alarmas, cortar cosas como música o navegación y no arrancar al encender el teléfono. No la apaga: sus avisos, su accesibilidad y su teclado pueden seguir funcionando.</string>
+    <string name="warn_accessibility">Tiene un servicio de accesibilidad activado: al cerrarla se desactiva y tendrás que activarlo otra vez en Ajustes.</string>
+    <string name="warn_keyboard">Es uno de tus teclados: al cerrarla puede quedar desactivado y tendrás que activarlo otra vez en Ajustes.</string>
+    <string name="warn_assistant">Es tu asistente: al cerrarla puede dejar de serlo y tendrás que elegirlo otra vez en Ajustes.</string>
+    <string name="control_vpn_restricted">Está restringida en segundo plano, y eso puede dejarte sin protección.</string>
+    <string name="control_unrestrict">Quitar la restricción</string>
+    <string name="control_vpn">Es una app de VPN: Vigía no la cierra, restringe ni le quita permisos, para no dejarte sin su protección.</string>
+    <string name="open_app_info">Abrir en Ajustes</string>
+    <string name="action_done">Hecho.</string>
+    <string name="action_failed">No se pudo. %1$s</string>
+
+    <!-- Conexiones y procesador en vivo. -->
+    <string name="sockets_title">Conexiones abiertas por app</string>
+    <string name="sockets_needs_shizuku">Con Shizuku se ve a qué direcciones está conectada cada app en este momento.</string>
+    <string name="sockets_empty">No hay conexiones abiertas ahora.</string>
+    <string name="sockets_note">Es una foto de ahora de las conexiones establecidas: no muestra dominios, pierde las muy cortas y las de UDP sin destino fijo.</string>
+    <plurals name="destinations">
+        <item quantity="one">%d destino</item>
+        <item quantity="other">%d destinos</item>
+    </plurals>
+    <string name="listening_port">Espera conexiones en el puerto %1$d</string>
+    <string name="see_app">Ver la app</string>
+    <string name="cpu_title">Procesador ahora</string>
+    <string name="cpu_needs_shizuku">Con Shizuku se ve cuánto procesador y memoria usa cada app en este momento.</string>
+    <string name="cpu_total">En uso: %1$s</string>
+    <string name="cpu_row">%1$s del procesador · %2$s de memoria</string>
+    <string name="cpu_note">Porcentaje del total de todos los núcleos en los últimos segundos. La memoria es la que sus procesos tienen ahora en la RAM, contando entera la que comparten.</string>
+</resources>
